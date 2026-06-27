@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+fact_ledger/.processed_sessions.json
